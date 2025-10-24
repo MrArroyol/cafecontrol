@@ -1,0 +1,108 @@
+:root {
+  /* Light Theme */
+  --background-color: #f8f9fa;
+  --text-color: #212529;
+  --primary-color: #0d6efd;
+  --secondary-color: #6c757d;
+  --card-bg: #ffffff;
+  --card-border: #dee2e6;
+  --header-bg: #e9ecef;
+  --link-color: #0d6efd;
+  --link-hover-color: #0a58ca;
+}
+
+.dark-theme {
+  /* Dark Theme */
+  --background-color: #212529;
+  --text-color: #f8f9fa;
+  --primary-color: #6610f2; /* A purple-ish primary for dark mode */
+  --secondary-color: #6c757d;
+  --card-bg: #343a40;
+  --card-border: #495057;
+  --header-bg: #495057;
+  --link-color: #9a67ea;
+  --link-hover-color: #b388ff;
+}
+
+/* Apply theme variables */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar {
+  background-color: var(--header-bg) !important;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.navbar-brand,
+.nav-link {
+  color: var(--text-color) !important;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
+  color: var(--text-color);
+}
+
+.card-header {
+  background-color: var(--header-bg);
+  border-color: var(--card-border);
+  color: var(--text-color);
+}
+
+.alert-info {
+  background-color: var(--card-bg);
+  border-color: var(--card-border);
+  color: var(--text-color);
+}
+
+.alert-link {
+  color: var(--link-color);
+}
+
+/* Specific overrides for Bootstrap components */
+.btn-primary {
+  --bs-btn-bg: var(--primary-color);
+  --bs-btn-border-color: var(--primary-color);
+  --bs-btn-hover-bg: var(--link-hover-color);
+  --bs-btn-hover-border-color: var(--link-hover-color);
+  --bs-btn-active-bg: var(--link-hover-color);
+  --bs-btn-active-border-color: var(--link-hover-color);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--primary-color);
+  --bs-btn-border-color: var(--primary-color);
+  --bs-btn-hover-color: var(--text-color);
+  --bs-btn-hover-bg: var(--primary-color);
+  --bs-btn-hover-border-color: var(--primary-color);
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.text-muted {
+  color: var(--secondary-color) !important;
+}
+
+.bg-light {
+  background-color: var(--header-bg) !important;
+}
+
+.modal-content {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+.modal-header {
+  background-color: var(--header-bg);
+  border-bottom-color: var(--card-border);
+}
+
+.modal-footer {
+  border-top-color: var(--card-border);
+}

@@ -1,0 +1,32 @@
+{
+  "name": "cafe-control",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@brendon1555/authjs-mongoose-adapter": "^1.1.0",
+    "@stripe/stripe-js": "^8.0.0",
+    "bcryptjs": "^3.0.2",
+    "bootstrap": "^5.3.3",
+    "mercadopago": "^2.9.0",
+    "mongoose": "^8.4.0",
+    "next": "14.2.3",
+    "next-auth": "^4.24.11",
+    "qrcode.react": "^4.2.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "socket.io": "^4.7.5",
+    "socket.io-client": "^4.7.5",
+    "stripe": "^19.1.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3"
+  }
+}
